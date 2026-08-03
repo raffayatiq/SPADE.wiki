@@ -1,5 +1,3 @@
-# OpenInferenceReporter provenance
-
 The OpenInferenceReporter ingests OpenTelemetry spans emitted by agentic
 frameworks instrumented with [OpenInference](https://github.com/Arize-ai/openinference)
 semantic conventions and maps them to W3C PROV provenance elements.
