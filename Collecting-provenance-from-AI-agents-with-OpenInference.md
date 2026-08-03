@@ -29,11 +29,10 @@ vertex linked by `WasAssociatedWith`. See
 
 ## Prerequisites
 
-1. A SPADE build, referred to below as `$SPADE_HOME`.
+1. A SPADE build.
 2. An OpenTelemetry Collector.
 3. An agent instrumented with OpenInference, exporting OTLP traces to the
    collector.
-4. A filesystem path for the named pipe.
 
 ### Collector configuration
 
@@ -60,11 +59,6 @@ service:
 ### 1. Compile the reporter into SPADE
 
 ```
-cp reporter/AgentReporter.java  $SPADE_HOME/src/spade/reporter/
-cp reporter/OpenInferenceReporter.java   $SPADE_HOME/src/spade/reporter/
-cp cfg/spade.reporter.AgentReporter.config  $SPADE_HOME/cfg/
-
-cd $SPADE_HOME
 javac -cp "build:lib/*" -sourcepath src -d build \
   src/spade/reporter/AgentReporter.java \
   src/spade/reporter/OpenInferenceReporter.java
