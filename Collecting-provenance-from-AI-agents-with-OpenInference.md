@@ -1,5 +1,3 @@
-# Collecting provenance from AI agents with OpenInference
-
 This page walks through capturing [W3C PROV](https://www.w3.org/TR/prov-o/)
 provenance from AI-agent workloads with SPADE. Any agent framework instrumented
 with [OpenInference](https://github.com/Arize-ai/openinference) semantic
