@@ -3,7 +3,7 @@
 `AgenticReporter` transforms OpenTelemetry spans and events into a
 [W3C PROV](https://www.w3.org/TR/prov-overview/) representation.
 
-Agentic frameworks that emit OpenTelemetry GenAI telemetry are expected to be supported through the reporter's common semantic mapping, although compatibility beyond the tested frameworks has not been verified. Current tested and supported frameworks include:
+The reporter is designed to support agentic frameworks that emit OpenTelemetry GenAI telemetry through a common semantic mapping. Compatibility with additional frameworks is anticipated but has not been verified. The following frameworks have been tested and are supported:
 
 * AWS Strands
 * Google Agent Development Kit (ADK)
